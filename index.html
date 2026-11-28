@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pink Website</title>
+
+    <style>
+        /* 1. Үндсэн дизайн */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff0f6;
+            color: #5a2945;
+        }
+
+        /* 2. Menu */
+        header {
+            background: #ffcce0;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #7b3155;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        /* 3. Нүүр хэсэг */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(
+                135deg,
+                #ffcce0,
+                #f8b4d9,
+                #e8c8ff
+            );
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+            animation: float 2s infinite alternate;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        /* 4. Button */
+        .btn {
+            background: #e75480;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #c93668;
+            transform: scale(1.1);
+        }
+
+        /* 5. About хэсэг */
+        .about {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        .about p {
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* 6. Card хэсэг */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #e7b4cc;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        /* 7. Footer */
+        footer {
+            background: #ffcce0;
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* 8. Animation */
+        @keyframes float {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* 9. Гар утсанд тохируулах */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <div class="logo">🌸 My Pink Site</div>
+
+        <nav>
+            <a href="#home">Нүүр</a>
+            <a href="#about">Миний тухай</a>
+            <a href="#cards">Хэсгүүд</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <h1>Сайн байна уу! 💗</h1>
+        <p>Миний гоё вебсайтад тавтай морил ✨</p>
+        <a href="#about" class="btn">Миний тухай 🌷</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>🌸 Миний тухай</h2>
+
+        <p>
+            Энэ бол миний өөрийн бүтээсэн анхны вебсайт.
+            Би HTML, CSS болон JavaScript сурч байгаа.
+            Миний вебсайтад тавтай морил!
+        </p>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards" id="cards">
+
+        <div class="card">
+            <h3>🎀 Миний дуртай зүйл</h3>
+            <p>Энд дуртай зүйлсээ бичээрэй.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌷 Миний мөрөөдөл</h3>
+            <p>Энд мөрөөдлөө бичээрэй.</p>
+        </div>
+
+        <div class="card">
+            <h3>✨ Миний зорилго</h3>
+            <p>Энд зорилгоо бичээрэй.</p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with love ♡</p>
+        <p>© 2026 My Pink Website</p>
+    </footer>
+
+    <script>
+        // Вебсайт ачаалагдсан үед мэндчилгээ
+        console.log("Миний вебсайт амжилттай ачаалагдлаа!");
+    </script>
+
+</body>
+</html>
